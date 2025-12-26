@@ -1,0 +1,73 @@
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 5rem 1.25rem 6rem;
+  color: var(--ifm-font-color-base);
+}
+
+/* Hero */
+.hero {
+  margin-bottom: 5rem;
+}
+
+.heading {
+  font-size: 2.6rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ifm-font-color-base);
+}
+
+.subheading {
+  margin-top: 1.25rem;
+  max-width: 680px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Links */
+.links {
+  margin-top: 2.5rem;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.primaryLink {
+  font-weight: 500;
+  color: var(--ifm-link-color);
+  text-decoration: none;
+}
+
+.primaryLink:hover {
+  text-decoration: underline;
+}
+
+.secondaryLink {
+  font-weight: 500;
+  color: var(--ifm-color-emphasis-600);
+  text-decoration: none;
+}
+
+.secondaryLink:hover {
+  color: var(--ifm-link-color);
+}
+
+/* Sections */
+.sections {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+.section h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--ifm-font-color-base);
+}
+
+.section p {
+  max-width: 640px;
+  line-height: 1.6;
+  color: var(--ifm-color-emphasis-700);
+}
